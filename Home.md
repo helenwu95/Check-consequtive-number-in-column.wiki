@@ -5,7 +5,5 @@ Welcome to the Check-consequtive-number-in-column wiki!
 # Markdown
 
 chinese
-
 english
-
 japanese
